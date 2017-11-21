@@ -1,0 +1,2 @@
+Welcome to the myQlearner Diary!
+Here I will detail the process of creating this Web Application. I intend for this Diary to be a captains log of Ups and Downs, trials and tribulations and maybe even brief moments of Web Application Wizardry.
