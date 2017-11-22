@@ -4,15 +4,15 @@ With my project in my mind I began to ask myself the inaugural question, How? I 
 The first thing I did was open a q process and have it listen on a port. This can be done in one of two ways, i.e. from the command line `$ q -p 5000` or within the q process `q)\p 5000`.
 Following this I went to my browser and typed in localhost:5000 and voila! a white screen appeared. I returned to my q process and typed in the following line of code:
 
-                    `q)trade:([]time:12:00,13:00,14:00;price:13. 12.5 14.;volume: 20 10 30)`
+    `q)trade:([]time:12:00,13:00,14:00;price:13. 12.5 14.;volume: 20 10 30)`
 
 The above line of q code is standard code to create a table, with three columns time, price & volume with three records. When I reloaded the browser page I viewed that same table
 
->                                            time  price volume
->                                            ------------------
->                                            12:00 13    20    
->                                            13:00 12.5  10    
->                                            14:00 14    30   
+>        time  price volume
+>        ------------------
+>        12:00 13    20    
+>        13:00 12.5  10    
+>        14:00 14    30   
 
 Whilst this was still some distance away from where I wanted to be in my project, it signified an important boundary that I had to cross, I would be able to interact with a q session via a web browser. But how would I interact with the q session in such a way that a user could input some q code and have that code interpreted and given the output? Enter Websockets.
 The latter portion of the week was spent creating a basic html script which would provide an interface to a connection function which would check if the q session was active and if so connect to it, whilst displaying an output to the user to show both outcomes.
